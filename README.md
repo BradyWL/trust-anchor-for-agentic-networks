@@ -12,3 +12,5 @@ As AI agents become ubiquitous, the fundamental security challenge shifts from "
 
 ## Research Status
 Full architecture and staged implementation plans are currently under restricted research access. This repository serves as a public concept marker for cross-disciplinary discussion.
+
+https://mp.weixin.qq.com/s/BicaMU9MZYjeCuB6xWdGlQ
